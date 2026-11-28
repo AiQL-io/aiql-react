@@ -33,6 +33,7 @@ const ARTIFACT_TYPES = new Set<AiqlArtifactType>([
   "inquiry",
   "document",
   "written-document",
+  "spreadsheet",
 ]);
 
 function parseArtifactOpen(data: unknown): ArtifactOpenEvent | null {
