@@ -15,7 +15,8 @@ export type AiqlArtifactType =
   | "presentation"
   | "inquiry"
   | "document"
-  | "written-document";
+  | "written-document"
+  | "spreadsheet";
 
 export interface ArtifactOpenEvent {
   type: AiqlArtifactType;

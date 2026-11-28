@@ -154,7 +154,7 @@ Inside `/embed/*`, clicking an artifact preview posts `ARTIFACT_OPEN` to the par
 
 ```ts
 {
-  type: "canvas" | "dashboard" | "presentation" | "inquiry" | "document" | "written-document";
+  type: "canvas" | "dashboard" | "presentation" | "inquiry" | "document" | "written-document" | "spreadsheet";
   id: string;
   path: string; // Observatory path from the iframe
 }
